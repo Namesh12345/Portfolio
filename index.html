@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  margin: 0;
+  display: flex; 
+  font-family: Arial;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 200px;
+  background: #333;
+  height: 100vh;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  padding: 12px;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  background: #575757;
+}
+
+/* Page area */
+.main {
+  flex: 1;
+}
+
+iframe {
+  width: 100%;
+  height: 100vh;
+  border: none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <a href="home.html" target="frame">Home</a>
+  <a href="about.html" target="frame">About</a>
+  <a href="services.html" target="frame">Services</a>
+  <a href="contact.html" target="frame">Contact</a>
+</div>
+
+<!-- Page Load Area -->
+<div class="main">
+  <iframe name="frame" src="home.html"></iframe>
+</div>
+
+</body>
+</html>
